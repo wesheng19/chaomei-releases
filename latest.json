@@ -2,10 +2,10 @@
   "version": "0.2.3",
   "build": 5,
   "download_url": "https://github.com/wesheng19/chaomei-releases/releases/download/v0.2.3/chaomei-browser-macOS11-arm64.zip",
-  "sha256": "b54c66d237df4082b6188a33d401ea1c132fefbe103b8235d49b7aea32779ad9",
+  "sha256": "c75914cb17c7e5bd58d9fd71d11ffdd2b1740370b467de9d2447448c0c9b3533",
   "release_notes": [
     "修复早期反馈数据库升级后无法保存需求的问题",
-    "完成真实邮件转私有 Issue 和自动更新验证"
+    "更新清单和反馈状态改用 GitHub Pages，避免额外网络重定向"
   ],
   "mandatory": false
 }
