@@ -1,12 +1,11 @@
 {
-  "version": "0.2.0",
-  "build": 2,
-  "download_url": "https://github.com/wesheng19/chaomei-releases/releases/download/v0.2.0/%E8%B6%85%E7%BE%8E-browser-macOS11-arm64.zip",
-  "sha256": "71240d69824e43de0a05c10049819c665c0673817b89ffcdb310ce16ef2dee61",
+  "version": "0.2.3",
+  "build": 5,
+  "download_url": "https://github.com/wesheng19/chaomei-releases/releases/download/v0.2.3/chaomei-browser-macOS11-arm64.zip",
+  "sha256": "b54c66d237df4082b6188a33d401ea1c132fefbe103b8235d49b7aea32779ad9",
   "release_notes": [
-    "支持 GitHub 自动检查和安装更新",
-    "支持在 Agent 内提交需求并跟踪发布状态",
-    "更新前自动备份，启动失败自动恢复"
+    "修复早期反馈数据库升级后无法保存需求的问题",
+    "完成真实邮件转私有 Issue 和自动更新验证"
   ],
   "mandatory": false
 }
