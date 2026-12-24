@@ -1,7 +1,7 @@
 {
   "0123456789abcdef0123456789abcdef": {
     "issue_number": 1,
-    "release_version": "",
-    "status": "已提交"
+    "release_version": "0.2.1",
+    "status": "已发布"
   }
 }
