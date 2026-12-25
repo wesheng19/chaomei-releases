@@ -1,8 +1,8 @@
 {
   "version": "0.2.6",
   "build": 8,
-  "download_url": "https://wesheng19.github.io/chaomei-releases/packages/chaomei-browser-macOS11-arm64.zip",
-  "sha256": "7c2f2b8e4c1f7124a546354244db6782de0befc65d815201c113c494682e0e4d",
+  "download_url": "https://cdn.jsdelivr.net/gh/wesheng19/chaomei-releases@06410b4c5c292b1a1279c4c33e4fb8fb58888a9b/packages/chaomei-browser-macOS11-arm64.zip",
+  "sha256": "7a525b6edef18e3ed1afbba071e463df0274d9c28a82d543c81b0670097d8fbf",
   "release_notes": [
     "修复全新安装误触发 Xcode 开发工具安装",
     "修复邮件序号撞号导致的漏同步",
