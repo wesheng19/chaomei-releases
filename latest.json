@@ -1,11 +1,14 @@
 {
-  "version": "0.2.4",
-  "build": 6,
-  "download_url": "https://github.com/wesheng19/chaomei-releases/releases/download/v0.2.4/chaomei-browser-macOS11-arm64.zip",
-  "sha256": "9181a02f12770f36539070e9891e6eee38894236df623f84d78a8700b4af3b35",
+  "version": "0.2.6",
+  "build": 8,
+  "download_url": "https://github.com/wesheng19/chaomei-releases/releases/download/v0.2.6/chaomei-browser-macOS11-arm64.zip",
+  "sha256": "7c2f2b8e4c1f7124a546354244db6782de0befc65d815201c113c494682e0e4d",
   "release_notes": [
-    "需求邮件改为从企业邮箱发送到 wesheng19@gmail.com",
-    "GitHub Actions 切换到 Gmail IMAP"
+    "修复全新安装误触发 Xcode 开发工具安装",
+    "修复邮件序号撞号导致的漏同步",
+    "沟通助手和邮箱提问统一回到 Agent 显示",
+    "新增独立对话和历史对话恢复",
+    "分发包强制检查用户数据，首次启动保持干净状态"
   ],
   "mandatory": false
 }
